@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="dark" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آية وحديث</title>
+    <meta
+      name="description"
+      content="تطبيق يعرض آيات قرآنية كريمة وأحاديث نبوية شريفة مع تفسيرها وشرحها، بهدف نشر العلم الشرعي النافع."
+    />
+    <meta property="og:title" content="آية وحديث" />
+    <meta
+      property="og:description"
+      content="تطبيق يعرض آيات قرآنية كريمة وأحاديث نبوية شريفة مع تفسيرها وشرحها، بهدف نشر العلم الشرعي النافع."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ayah_hadith_theme');
+          var theme = saved === 'light' ? 'light' : 'dark';
+          var root = document.documentElement;
+          root.setAttribute('data-theme', theme);
+          if (theme === 'dark') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

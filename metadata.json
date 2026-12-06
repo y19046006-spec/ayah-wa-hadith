@@ -1,0 +1,6 @@
+{
+  "name": "آية وحديث",
+  "description": "تطبيق يعرض آيات قرآنية كريمة وأحاديث نبوية شريفة مع تفسيرها وشرحها، بهدف نشر العلم الشرعي النافع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
